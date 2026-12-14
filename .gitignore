@@ -1,29 +1,40 @@
-# macOS
 .DS_Store
-
-# R temporary files
 .Rhistory
 .RData
 .Ruserdata
 .Rproj.user/
-
-# Original and intermediate datasets
-data/raw/
-data/test/
-data/processed/
-data/reference/
 *.rds
-
-# Individual-level derived data
-results/candidate_genes/Genotype_phenotype_data.tsv
-results/PCA/PCA_scores.tsv
-results/kinship/Kinship_matrix.tsv
-results/QC/sample_QC.tsv
-
-# Course materials
-BVG-7003_Assignment_3_EN.pdf
-
-# Temporary and archived files
 *.tmp
 *.bak
+*.pdf
 analyses/
+data/raw/
+data/processed/
+data/reference/
+data/test/*
+results/**
+!results/**/
+!results/QC/dataset_summary.tsv
+!results/QC/QC_summary.tsv
+!results/PCA/PCA_explained_variance.tsv
+!results/kinship/Kinship_summary.tsv
+!results/GWAS/Model_comparison.tsv
+!results/GWAS/FDR_summary.tsv
+!results/GWAS/Significant_SNPs_combined.tsv
+!results/GWAS/GWAS_parameters.tsv
+!results/GWAS/sessionInfo.txt
+!results/figures/PCA_PC1_PC2.png
+!results/figures/PCA_scree_plot.png
+!results/figures/Kinship_heatmap.png
+!results/figures/Manhattan_GLM.png
+!results/figures/Manhattan_MLM.png
+!results/figures/Manhattan_FarmCPU.png
+!results/figures/QQ_model_comparison.png
+!results/candidate_genes/Candidate_regions.tsv
+!results/candidate_genes/Candidate_gene_summary.tsv
+!results/candidate_genes/Candidate_genes.tsv
+!results/candidate_genes/Nearest_genes.tsv
+!results/candidate_genes/LD_Chr18_44981200.png
+!results/candidate_genes/LD_Chr8_18400568.png
+!data/test/RDW_ratio_genotype.hmp.txt
+!data/test/RDW_ratio_phenotype.txt
