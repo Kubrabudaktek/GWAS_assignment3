@@ -1,0 +1,10 @@
+Parameter	Value
+Trait	RDW_ratio
+Individuals	255
+SNPs	36093
+Principal components	3
+Kinship method	VanRaden
+Models	GLM, MLM, FarmCPU
+Alpha	0.05
+Bonferroni threshold	1.38531017094728e-06
+rMVP version	1.4.6

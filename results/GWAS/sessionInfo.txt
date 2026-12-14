@@ -1,0 +1,24 @@
+R version 4.5.0 (2025-04-11)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.6
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] tr_TR.UTF-8/tr_TR.UTF-8/tr_TR.UTF-8/C/tr_TR.UTF-8/tr_TR.UTF-8
+
+time zone: America/Toronto
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] bigmemory_4.6.6     data.table_1.18.6.1 rMVP_1.4.6         
+
+loaded via a namespace (and not attached):
+[1] bigmemory.sri_0.1.8 MASS_7.3-65         compiler_4.5.0     
+[4] parallel_4.5.0      tools_4.5.0         Rcpp_1.1.2         
+[7] uuid_1.2-1          RhpcBLASctl_0.23-42

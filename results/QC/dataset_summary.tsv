@@ -1,0 +1,12 @@
+Metric	Count
+Original genotype samples	298
+Original phenotype samples	281
+Matched samples	281
+Samples without phenotype records	17
+Missing RDW_ratio phenotypes	26
+Final test samples	255
+Original SNPs	78453
+Test SNPs before QC	78453
+Chromosomes	20
+Duplicated original SNP IDs	63
+Duplicated new SNP IDs	0

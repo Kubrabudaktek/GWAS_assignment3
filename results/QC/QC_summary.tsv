@@ -1,0 +1,16 @@
+Metric	Value
+Samples before QC	255
+Samples removed due to missingness	0
+Samples after QC	255
+SNPs before QC	78453
+Missing genotype calls before QC	0
+Heterozygous calls before QC	84
+SNPs failing missingness filter	0
+Monomorphic SNPs	12961
+SNPs failing MAF after missingness filter	42360
+Total SNPs removed	42360
+SNPs after QC	36093
+Imputed genotype calls	0
+Missing genotype calls after QC	0
+SNP retention percentage	46.01
+SNP removal percentage	53.99

@@ -1,0 +1,77 @@
+======================== Welcome to MVP =========================
+    an R package for Memory-efficient, Visualization-enhanced    
+     and Parallel-accelerated genome-wide association study      
+                      __  __  __   __  ___                       
+                     |  \/  | \ \ / / | _ \                      
+                     | |\/| |  \ V /  |  _/                      
+                     |_|  |_|   \_/   |_|        Version: 1.4.6  
+  Design & Maintain: Lilin Yin, Haohao Zhang, and Xiaolei Liu    
+  Contributors: Zhenshuang Tang, Jingya Xu, Dong Yin, Zhiwu      
+  Zhang, Xiaohui Yuan, Mengjin Zhu, Shuhong Zhao, Xinyun Li      
+  Mailto: xiaoleiliu@mail.hzau.edu.cn, ylilin@mail.hzau.edu.cn   
+=================================================================
+Start: 2026-12-13 20:15:42 EST 
+The log has been output to the file: results/GWAS/MVP.20261213_201542.log 
+Input data has 255 individuals and 36093 markers 
+Markers are detected to be stored by row 
+Analyzed trait: RDW_ratio 
+Number of threads used: 2 
+No high performance math library detected! The computational efficiency would be greatly reduced
+Calculate allele frequency... 
+Eigen Decomposition on GRM 
+Number of provided covariates of GLM: 3 
+Number of provided covariates of MLM: 3 
+Number of provided covariates of FarmCPU: 3 
+-------------------------GWAS Start------------------------- 
+General Linear Model (GLM) Start... 
+scanning...
+Genomic inflation factor (lambda): 1.0577 
+Writing results to local file 
+Mixed Linear Model (MLM) Start... 
+Variance components using: BRENT 
+Estimated Vg and Ve: 0.000038 0.248223 
+scanning...
+Genomic inflation factor (lambda): 1.06 
+Writing results to local file 
+FarmCPU Start... 
+Current loop: 1 out of maximum of 10 
+seqQTN: 
+NULL 
+number of covariates in current loop is: 
+3 
+scanning... 
+Current loop: 2 out of maximum of 10 
+Optimizing Pseudo QTNs... 
+seqQTN: 
+2626 1134 34026 19243 16095 7540 32660 30032 21465 12405 
+number of covariates in current loop is: 
+13 
+scanning... 
+Current loop: 3 out of maximum of 10 
+Optimizing Pseudo QTNs... 
+seqQTN: 
+2626 32660 28984 34026 7540 32066 31400 30032 12405 21465 16095 19243 1134 
+number of covariates in current loop is: 
+16 
+scanning... 
+Current loop: 4 out of maximum of 10 
+Optimizing Pseudo QTNs... 
+seqQTN: 
+34026 28984 7540 31400 2626 32066 12405 32660 16095 13166 19243 30032 21465 1134 
+number of covariates in current loop is: 
+17 
+scanning... 
+Current loop: 5 out of maximum of 10 
+Optimizing Pseudo QTNs... 
+seqQTN: 
+34026 7540 32066 12405 28984 13166 31400 2626 21465 32660 16095 30032 1134 19243 
+number of covariates in current loop is: 
+17 
+scanning... 
+Genomic inflation factor (lambda): 0.834 
+Writing results to local file 
+Significant level: 1.39e-06 
+Results are stored at Working Directory: results/GWAS 
+End: 2026-12-13 20:15:43 EST 
+Total running time: 1s 
+===================== MVP ACCOMPLISHED ===================== 

@@ -1,0 +1,9 @@
+Lead_SNP	Chromosome	Lead_Position	Gene_ID	Start	End	Strand	Distance_to_SNP_bp	Overlaps_LD_region	Function
+"Chr2_30198553"	2	30198553	"Glyma.02G178400"	30181591	30182606	"+"	15947	FALSE	"unknown protein; IPR008480 (Protein of unknown function DUF761, plant)"
+"Chr19_39297090"	19	39297090	"Glyma.19G132300"	39293540	39297547	"-"	0	TRUE	"response regulator 9; IPR011006 (CheY-like superfamily); GO:0000156 (phosphorelay response regulator activity), GO:0000160 (phosphorelay signal transduction system)"
+"Chr5_6903523"	5	6903523	"Glyma.05G068200"	6902303	6907018	"+"	0	TRUE	"uncharacterized protein LOC100797655 isoform X1 [Glycine max]"
+"Chr18_44981200"	18	44981200	"Glyma.18G187000"	44979631	44980959	"+"	241	TRUE	"NAD(P)-binding Rossmann-fold superfamily protein; IPR002347 (Glucose/ribitol dehydrogenase)"
+"Chr8_1935792"	8	1935792	"Glyma.08G024200"	1930916	1935158	"+"	634	TRUE	"RNA polymerase II transcriptional coactivator; IPR009044 (ssDNA-binding transcriptional regulator), IPR009057 (Homeodomain-like), IPR017415 (RNA polymerase II transcriptional coactivator KELP); GO:0003677 (DNA binding), GO:0003713 (transcription coactivator activity)"
+"Chr17_16903711"	17	16903711	"Glyma.17G172100"	16767027	16775605	"+"	128106	FALSE	"RING finger protein 165-like [Glycine max]; IPR013083 (Zinc finger, RING/FYVE/PHD-type); GO:0005515 (protein binding), GO:0008270 (zinc ion binding)"
+"Chr8_18400568"	8	18400568	"Glyma.08G226600"	18391180	18403568	"-"	0	TRUE	"high chlorophyll fluorescence phenotype 173; IPR008979 (Galactose-binding domain-like), IPR013857 (NADH:ubiquinone oxidoreductase intermediate-associated protein 30), IPR016040 (NAD(P)-binding domain)"
+"Chr18_27291584"	18	27291584	"Glyma.18G150100"	27332702	27333499	"+"	41118	FALSE	"receptor lectin kinase; IPR008985 (Concanavalin A-like lectin/glucanases superfamily), IPR013320 (Concanavalin A-like lectin/glucanase, subgroup), IPR016363 (Lectin); GO:0030246 (carbohydrate binding)"

@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Original and intermediate datasets
+data/raw/
+data/test/
+data/processed/
+data/reference/
+*.rds
+
+# Individual-level derived data
+results/candidate_genes/Genotype_phenotype_data.tsv
+results/PCA/PCA_scores.tsv
+results/kinship/Kinship_matrix.tsv
+results/QC/sample_QC.tsv
+
+# Course materials
+BVG-7003_Assignment_3_EN.pdf
+
+# Temporary and archived files
+*.tmp
+*.bak
+analyses/
