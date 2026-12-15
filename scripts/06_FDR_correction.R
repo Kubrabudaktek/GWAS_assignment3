@@ -102,8 +102,25 @@ fwrite(
   sep = "\t"
 )
 
+# Combine significant SNPs across models
+combined <- rbindlist(
+  significant_list,
+  use.names = TRUE,
+  fill = TRUE
+)
+
+# Remove redundant model-specific p-value columns
+redundant_columns <- intersect(
+  paste0(trait, ".", models),
+  names(combined)
+)
+
+if (length(redundant_columns) > 0) {
+  combined[, (redundant_columns) := NULL]
+}
+
 fwrite(
-  rbindlist(significant_list, use.names = TRUE, fill = TRUE),
+  combined,
   "results/GWAS/Significant_SNPs_combined.tsv",
   sep = "\t"
 )
