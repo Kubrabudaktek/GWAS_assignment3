@@ -557,6 +557,9 @@ Several significant SNPs had minor allele frequencies below
 supported by only 20 minor-allele homozygous accessions
 out of 255.
 
+Candidate genes require independent functional validation.
+Small numerical differences may occur across software environments.
+
 ### Sensitivity to extreme phenotype values
 
 A single-marker GLM sensitivity analysis was performed
@@ -627,9 +630,6 @@ and PCA analysis, from the repository root:
 The original Bonferroni threshold (0.05 / 36,093)
 is retained for comparison. This exploratory analysis
 does not modify the primary GWAS results.
-
-Candidate genes require independent functional validation.
-Small numerical differences may occur across software environments.
 
 ## 11. References
 
